@@ -1,4 +1,4 @@
-# Nguyễn Thị Minh Thư — Portfolio Product Owner Intern
+# Nguyễn Thị Minh Thư — Portfolio Product Manager Intern
 
 Portfolio cá nhân giới thiệu các dự án, kỹ năng và quá trình học tập, phát triển trong lĩnh vực Quản lý sản phẩm (Product Management) và Phân tích nghiệp vụ (Business Analysis).
 
